@@ -11,6 +11,93 @@
  ],
  "stories": [
   {
+   "id": "bezos",
+   "topic": "יזמים",
+   "title": "בזוס: המכתב שהבטיח לא להרוויח",
+   "subtitle": "ב־1997 כתב מנכ\"ל של חנות ספרים קטנה ומפסידה מכתב לבעלי המניות שנשמע כמו התאבדות עסקית, ואז צירף אותו מחדש כל שנה במשך יותר מעשרים שנה",
+   "why": "זה סיפור על איש שעזב את אחת העבודות הנחשקות בוול סטריט בגלל מספר אחד, ובנה חברה על רעיון שכמעט כל המשקיעים לא אהבו: להפסיד היום כדי לנצח מחר. בארבעה פרקים תעבור מהקיצים בחווה בטקסס, דרך המוסך עם שולחנות הדלת והפעמון שנותק, ועד המכתב של 1997 והקריסה של 2000 שכמעט מחקה הכול. תצא עם כלים פשוטים לקבלת החלטות גדולות, ועם הבנה של מה זה באמת לשחק משחק ארוך.",
+   "takeaways": [
+    "שאלת גיל שמונים: על מה תתחרט יותר, על ניסיון שנכשל או על כך שלא ניסית?",
+    "עקרונות כתובים שחוזרים אליהם כל שנה הם מה שמחזיק אותך בזמנים קשים",
+    "מזומנים בבנק וזמן לשרוד שווים יותר מרווח על הנייר, והם מה שמאפשר משחק ארוך"
+   ],
+   "cover": "img/bezos.jpg",
+   "weekly": null,
+   "chapters": [
+    {
+     "title": "פרק 1: המספר 2,300",
+     "min": 14,
+     "ready": true
+    },
+    {
+     "title": "פרק 2: הפעמון במוסך",
+     "min": 14,
+     "ready": true
+    },
+    {
+     "title": "פרק 3: הכול עניין של טווח ארוך",
+     "min": 14,
+     "ready": true
+    },
+    {
+     "title": "פרק 4: אאוץ', והגלגל",
+     "min": 14,
+     "ready": true
+    }
+   ],
+   "min": 56,
+   "added": 1796511461,
+   "assets": [
+    "img/bezos-1.jpg",
+    "img/bezos-2.jpg",
+    "img/bezos-3.jpg",
+    "img/bezos.jpg"
+   ]
+  },
+  {
+   "id": "blakely",
+   "topic": "יזמים",
+   "title": "בלייקלי: 5,000 דולר וזוג מספריים",
+   "subtitle": "מוכרת פקסים מדלת לדלת שנכשלה במבחן הכניסה למשפטים חתכה ערב אחד זוג גרביונים, ובנתה מזה חברה של מיליארד דולר בלי משקיע אחד",
+   "why": "זה סיפור על אישה שבמשך שנים נראתה כאילו החיים לא מסתדרים לה, ובדיעבד התברר שכל כישלון בנה בה כלי שהיא תצטרך. בארבעה פרקים תעבור מהשאלה המוזרה שאבא שלה שאל ליד שולחן ארוחת הערב, דרך הפטנט שכתבה לבד בספרייה והמפעלים שסירבו לה, ועד לעשר דקות בדאלאס שבהן לקחה קניינית לשירותים. תצא עם דרך חדשה להסתכל על כישלון, ועם הבנה מעשית של איך מוכרים מוצר שאף אחד עוד לא מכיר.",
+   "takeaways": [
+    "כישלון הוא לא תוצאה אלא סימן שניסית: מי שלא נכשל השבוע כנראה לא ניסה שום דבר חדש",
+    "השנים שנראות כמו מבוי סתום הן לעתים קרובות ההכשרה הכי טובה שתקבל",
+    "במכירות, להראות מנצח להסביר: תן ללקוח לראות, לטעום ולהרגיש את התוצאה"
+   ],
+   "cover": "img/blakely.jpg",
+   "weekly": null,
+   "chapters": [
+    {
+     "title": "פרק 1: במה נכשלת השבוע?",
+     "min": 14,
+     "ready": true
+    },
+    {
+     "title": "פרק 2: גרביונים בלי כפות",
+     "min": 14,
+     "ready": true
+    },
+    {
+     "title": "פרק 3: עשר דקות בדאלאס",
+     "min": 14,
+     "ready": true
+    },
+    {
+     "title": "פרק 4: המיליארד והשאלה",
+     "min": 14,
+     "ready": true
+    }
+   ],
+   "min": 56,
+   "added": 1796511461,
+   "assets": [
+    "img/blakely-1.jpg",
+    "img/blakely-2.jpg",
+    "img/blakely.jpg"
+   ]
+  },
+  {
    "id": "disney",
    "topic": "יזמים",
    "title": "דיסני: פשיטת רגל לפני הקסם",
@@ -46,7 +133,7 @@
     }
    ],
    "min": 61,
-   "added": 1796424779,
+   "added": 1796510550,
    "assets": [
     "img/disney-1.jpg",
     "img/disney-2.jpg",
@@ -90,7 +177,7 @@
     }
    ],
    "min": 60,
-   "added": 1796424779,
+   "added": 1796510550,
    "assets": [
     "img/kroc-1.jpg",
     "img/kroc-2.jpg",
@@ -134,7 +221,7 @@
     }
    ],
    "min": 57,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/alexandria-1.jpg",
     "img/alexandria-2.jpg",
@@ -178,7 +265,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/alphago-1.jpg",
     "img/alphago-2.jpg",
@@ -221,7 +308,7 @@
     }
    ],
    "min": 57,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/apollo11-1.jpg",
     "img/apollo11-2.jpg",
@@ -265,7 +352,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/berlin-wall-1.jpg",
     "img/berlin-wall-2.jpg",
@@ -309,7 +396,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/black-death-1.jpg",
     "img/black-death-2.jpg",
@@ -353,7 +440,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/bolt-1.jpg",
     "img/bolt-2.jpg",
@@ -397,7 +484,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/buffett-1.jpg",
     "img/buffett-2.jpg",
@@ -440,7 +527,7 @@
     }
    ],
    "min": 57,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/churchill-1940-1.jpg",
     "img/churchill-1940-2.jpg",
@@ -483,7 +570,7 @@
     }
    ],
    "min": 55,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/crash-1929-1.jpg",
     "img/crash-1929-2.jpg",
@@ -527,7 +614,7 @@
     }
    ],
    "min": 57,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/gamestop-1.jpg",
     "img/gamestop-2.jpg",
@@ -571,7 +658,7 @@
     }
    ],
    "min": 58,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/genghis-1.jpg",
     "img/genghis-2.jpg",
@@ -615,7 +702,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/israel-1985-1.jpg",
     "img/israel-1985-2.jpg",
@@ -659,7 +746,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/istanbul-2005-1.jpg",
     "img/istanbul-2005-2.jpg",
@@ -703,7 +790,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/jobs-1.jpg",
     "img/jobs-2.jpg",
@@ -746,7 +833,7 @@
     }
    ],
    "min": 57,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/john-law-1.jpg",
     "img/john-law-2.jpg",
@@ -790,7 +877,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/jordan-arena.jpg",
     "img/jordan-baseball.jpg",
@@ -834,7 +921,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/kobe-1.jpg",
     "img/kobe-2.jpg",
@@ -877,7 +964,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/lego-1.jpg",
     "img/lego-2.jpg",
@@ -920,7 +1007,7 @@
     }
    ],
    "min": 57,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/lehman-2008-1.jpg",
     "img/lehman-2008-2.jpg",
@@ -964,7 +1051,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/maccabi-1977-1.jpg",
     "img/maccabi-1977-2.jpg",
@@ -1008,7 +1095,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/madoff-1.jpg",
     "img/madoff-2.jpg",
@@ -1052,7 +1139,7 @@
     }
    ],
    "min": 54,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/marcus-danube.jpg",
     "img/marcus-plague.jpg",
@@ -1105,7 +1192,7 @@
     }
    ],
    "min": 11,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/money.jpg"
    ]
@@ -1146,7 +1233,7 @@
     }
    ],
    "min": 54,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/musk-2008-1.jpg",
     "img/musk-2008-2.jpg",
@@ -1190,7 +1277,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/nike-hero.jpg",
     "img/nike-kobe.jpg",
@@ -1234,7 +1321,7 @@
     }
    ],
    "min": 57,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/nokia-1.jpg",
     "img/nokia-2.jpg",
@@ -1278,7 +1365,7 @@
     }
    ],
    "min": 55,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/panama-1.jpg",
     "img/panama-2.jpg",
@@ -1322,7 +1409,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/btc-hero.jpg",
     "img/btc-satoshi.jpg",
@@ -1366,7 +1453,7 @@
     }
    ],
    "min": 54,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/pyramids-1.jpg",
     "img/pyramids-2.jpg",
@@ -1410,7 +1497,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/rome-fall-1.jpg",
     "img/rome-fall-2.jpg",
@@ -1454,7 +1541,7 @@
     }
    ],
    "min": 60,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/socrates-1.jpg",
     "img/socrates-2.jpg",
@@ -1497,7 +1584,7 @@
     }
    ],
    "min": 58,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/tulips-1.jpg",
     "img/tulips-2.jpg",
@@ -1541,7 +1628,7 @@
     }
    ],
    "min": 58,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/venice-1.jpg",
     "img/venice-2.jpg",
@@ -1585,7 +1672,7 @@
     }
    ],
    "min": 56,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/volcker-1.jpg",
     "img/volcker-2.jpg",
@@ -1629,7 +1716,7 @@
     }
    ],
    "min": 55,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/weimar-1.jpg",
     "img/weimar-2.jpg",
@@ -1673,7 +1760,7 @@
     }
    ],
    "min": 57,
-   "added": 1796424159,
+   "added": 1796424158,
    "assets": [
     "img/wimbledon-2008-1.jpg",
     "img/wimbledon-2008-2.jpg",
@@ -1855,5 +1942,5 @@
    ]
   }
  ],
- "built": 1796424861
+ "built": 1796511461
 }
