@@ -11,6 +11,94 @@
  ],
  "stories": [
   {
+   "id": "hansa",
+   "topic": "היסטוריה",
+   "title": "ההנזה: ברית הסוחרים ששלטה בים",
+   "subtitle": "בלי מלך, בלי צבא קבוע ובלי חוקה, רשת של סוחרים גרמנים שלטה בדג, במלח ובלחם של צפון אירופה, ואפילו הבריחה מלך מהממלכה שלו",
+   "why": "ההנזה היא אחת הדוגמאות הכי מרתקות בהיסטוריה לכוח שנבנה על כלכלה בלבד. בארבעה פרקים תבין איך עיר נמל אחת, ליבק, הפכה לצומת של חצי יבשת, איך רשת בלי מנהל אכפה כללים על מאתיים ערים, ולמה דווקא ההצלחה הגדולה שלה הפכה אותה לשמרנית מדי. זה שיעור מעולה על שליטה בצמתים, על תלות ועל המחיר של לא להשתנות.",
+   "takeaways": [
+    "מי שיושב בצומת בין מי שמייצר לבין מי שצריך, מחזיק בכוח גם בלי לייצר בעצמו",
+    "מוניטין ופחד מבידוד יכולים לאכוף כללים בלי משטרה, אבל רק כל עוד אין לאנשים חלופה",
+    "השיטה שהביאה אותך לפסגה לא תשאיר אותך שם כשהעולם משתנה"
+   ],
+   "cover": "img/hansa.jpg",
+   "weekly": null,
+   "chapters": [
+    {
+     "title": "פרק 1: הדג, המלח והצומת",
+     "min": 14,
+     "ready": true
+    },
+    {
+     "title": "פרק 2: מבצרי הסוחרים",
+     "min": 14,
+     "ready": true
+    },
+    {
+     "title": "פרק 3: הסוחרים שהבריחו מלך",
+     "min": 14,
+     "ready": true
+    },
+    {
+     "title": "פרק 4: הרשת שהפסיקה להיפגש",
+     "min": 13,
+     "ready": true
+    }
+   ],
+   "min": 55,
+   "added": 1797029812,
+   "assets": [
+    "img/hansa-1.jpg",
+    "img/hansa-2.jpg",
+    "img/hansa-3.jpg",
+    "img/hansa.jpg"
+   ]
+  },
+  {
+   "id": "industrial-revolution",
+   "topic": "כלכלה",
+   "title": "המהפכה התעשייתית: למה דווקא בריטניה",
+   "subtitle": "במשך אלפי שנים האדם הממוצע לא התעשר כמעט בכלל, ואז, על אי קטן אחד, הכול התחיל לזוז",
+   "why": "זה האירוע הכלכלי החשוב ביותר מאז המצאת החקלאות, וכל מה שיש לך היום מתחיל בו. בארבעה פרקים תפגוש את המכונות, הממציאים והיזמים שהתחילו את המהפכה, תבין את התשובות המרכזיות לשאלה למה היא קרתה דווקא בבריטניה, ותראה מי שילם את המחיר ומי נהנה מהפירות. זה גם מפתח מצוין להבין את המהפכה של הבינה המלאכותית שקורית עכשיו.",
+   "takeaways": [
+    "המצאות נולדות במקום שבו משתלם להמציא: שכר גבוה ופחם זול הפכו מכונות לעסק משתלם בבריטניה",
+    "רעיון מבריק בלי מודל עסקי, מימון ומכירות נשאר רעיון, כמו וואט לפני שפגש את בולטון",
+    "כל מהפכה טכנולוגית מתחלקת לאט: הדור הראשון משלם, והדורות הבאים נהנים"
+   ],
+   "cover": "img/industrial-revolution.jpg",
+   "weekly": null,
+   "chapters": [
+    {
+     "title": "פרק 1: המכונה שנושמת פחם",
+     "min": 14,
+     "ready": true
+    },
+    {
+     "title": "פרק 2: השמלה שהולידה מפעל",
+     "min": 14,
+     "ready": true
+    },
+    {
+     "title": "פרק 3: כוח למכירה",
+     "min": 14,
+     "ready": true
+    },
+    {
+     "title": "פרק 4: מי מרוויח מהמכונות",
+     "min": 14,
+     "ready": true
+    }
+   ],
+   "min": 56,
+   "added": 1797029812,
+   "assets": [
+    "img/industrial-revolution-1.jpg",
+    "img/industrial-revolution-2.jpg",
+    "img/industrial-revolution-3.jpg",
+    "img/industrial-revolution.jpg"
+   ]
+  },
+  {
    "id": "potosi",
    "topic": "כלכלה",
    "title": "פוטוסי: ההר שהיה שווה עולם",
@@ -46,7 +134,7 @@
     }
    ],
    "min": 56,
-   "added": 1796943129,
+   "added": 1797028961,
    "assets": [
     "img/potosi-1.jpg",
     "img/potosi-2.jpg",
@@ -90,7 +178,7 @@
     }
    ],
    "min": 56,
-   "added": 1796943084,
+   "added": 1797028961,
    "assets": [
     "img/south-sea-1.jpg",
     "img/south-sea-2.jpg",
@@ -134,7 +222,7 @@
     }
    ],
    "min": 57,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/alexandria-1.jpg",
     "img/alexandria-2.jpg",
@@ -178,7 +266,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/alphago-1.jpg",
     "img/alphago-2.jpg",
@@ -221,7 +309,7 @@
     }
    ],
    "min": 57,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/apollo11-1.jpg",
     "img/apollo11-2.jpg",
@@ -265,7 +353,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/apple-1997-1.jpg",
     "img/apple-1997-2.jpg",
@@ -308,7 +396,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/berlin-wall-1.jpg",
     "img/berlin-wall-2.jpg",
@@ -352,7 +440,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/bezos-1.jpg",
     "img/bezos-2.jpg",
@@ -396,7 +484,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/black-death-1.jpg",
     "img/black-death-2.jpg",
@@ -440,7 +528,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/blakely-1.jpg",
     "img/blakely-2.jpg",
@@ -483,7 +571,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/bolt-1.jpg",
     "img/bolt-2.jpg",
@@ -527,7 +615,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/buffett-1.jpg",
     "img/buffett-2.jpg",
@@ -570,7 +658,7 @@
     }
    ],
    "min": 57,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/churchill-1940-1.jpg",
     "img/churchill-1940-2.jpg",
@@ -613,7 +701,7 @@
     }
    ],
    "min": 55,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/crash-1929-1.jpg",
     "img/crash-1929-2.jpg",
@@ -657,7 +745,7 @@
     }
    ],
    "min": 61,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/disney-1.jpg",
     "img/disney-2.jpg",
@@ -701,7 +789,7 @@
     }
    ],
    "min": 57,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/gamestop-1.jpg",
     "img/gamestop-2.jpg",
@@ -745,7 +833,7 @@
     }
    ],
    "min": 58,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/genghis-1.jpg",
     "img/genghis-2.jpg",
@@ -789,7 +877,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/israel-1985-1.jpg",
     "img/israel-1985-2.jpg",
@@ -833,7 +921,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/istanbul-2005-1.jpg",
     "img/istanbul-2005-2.jpg",
@@ -877,7 +965,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/jobs-1.jpg",
     "img/jobs-2.jpg",
@@ -920,7 +1008,7 @@
     }
    ],
    "min": 57,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/john-law-1.jpg",
     "img/john-law-2.jpg",
@@ -964,7 +1052,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/jordan-arena.jpg",
     "img/jordan-baseball.jpg",
@@ -1008,7 +1096,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/kobe-1.jpg",
     "img/kobe-2.jpg",
@@ -1051,7 +1139,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/kodak-1.jpg",
     "img/kodak-2.jpg",
@@ -1094,7 +1182,7 @@
     }
    ],
    "min": 60,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/kroc-1.jpg",
     "img/kroc-2.jpg",
@@ -1138,7 +1226,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/lego-1.jpg",
     "img/lego-2.jpg",
@@ -1181,7 +1269,7 @@
     }
    ],
    "min": 57,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/lehman-2008-1.jpg",
     "img/lehman-2008-2.jpg",
@@ -1225,7 +1313,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/maccabi-1977-1.jpg",
     "img/maccabi-1977-2.jpg",
@@ -1269,7 +1357,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/madoff-1.jpg",
     "img/madoff-2.jpg",
@@ -1313,7 +1401,7 @@
     }
    ],
    "min": 54,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/marcus-danube.jpg",
     "img/marcus-plague.jpg",
@@ -1356,7 +1444,7 @@
     }
    ],
    "min": 60,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/medici-1.jpg",
     "img/medici-2.jpg",
@@ -1400,7 +1488,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/mobileye-1.jpg",
     "img/mobileye-2.jpg",
@@ -1454,7 +1542,7 @@
     }
    ],
    "min": 11,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/money.jpg"
    ]
@@ -1495,7 +1583,7 @@
     }
    ],
    "min": 54,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/musk-2008-1.jpg",
     "img/musk-2008-2.jpg",
@@ -1539,7 +1627,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/netflix-blockbuster-1.jpg",
     "img/netflix-blockbuster-2.jpg",
@@ -1582,7 +1670,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/nike-hero.jpg",
     "img/nike-kobe.jpg",
@@ -1626,7 +1714,7 @@
     }
    ],
    "min": 57,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/nokia-1.jpg",
     "img/nokia-2.jpg",
@@ -1670,7 +1758,7 @@
     }
    ],
    "min": 55,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/panama-1.jpg",
     "img/panama-2.jpg",
@@ -1714,7 +1802,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/btc-hero.jpg",
     "img/btc-satoshi.jpg",
@@ -1758,7 +1846,7 @@
     }
    ],
    "min": 54,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/pyramids-1.jpg",
     "img/pyramids-2.jpg",
@@ -1802,7 +1890,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/rome-fall-1.jpg",
     "img/rome-fall-2.jpg",
@@ -1846,7 +1934,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/schultz-1.jpg",
     "img/schultz-2.jpg",
@@ -1889,7 +1977,7 @@
     }
    ],
    "min": 60,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/socrates-1.jpg",
     "img/socrates-2.jpg",
@@ -1932,7 +2020,7 @@
     }
    ],
    "min": 58,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/tulips-1.jpg",
     "img/tulips-2.jpg",
@@ -1976,7 +2064,7 @@
     }
    ],
    "min": 58,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/venice-1.jpg",
     "img/venice-2.jpg",
@@ -2020,7 +2108,7 @@
     }
    ],
    "min": 59,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/voc-1.jpg",
     "img/voc-2.jpg",
@@ -2064,7 +2152,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/volcker-1.jpg",
     "img/volcker-2.jpg",
@@ -2108,7 +2196,7 @@
     }
    ],
    "min": 56,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/waze-1.jpg",
     "img/waze-2.jpg",
@@ -2151,7 +2239,7 @@
     }
    ],
    "min": 55,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/weimar-1.jpg",
     "img/weimar-2.jpg",
@@ -2195,7 +2283,7 @@
     }
    ],
    "min": 57,
-   "added": 1796942606,
+   "added": 1796942616,
    "assets": [
     "img/wimbledon-2008-1.jpg",
     "img/wimbledon-2008-2.jpg",
@@ -2377,5 +2465,5 @@
    ]
   }
  ],
- "built": 1796943197
+ "built": 1797029812
 }
